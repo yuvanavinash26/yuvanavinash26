@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080808,50:101B2D,100:0077B6&text=YUVAN%20AVINASH&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20BUILDER&descSize=14&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080808,50:101B2D,100:0077B6&text=YUVAN%20AVINASH&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20BUILDER&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences.;Exploring+AI+%26+Emerging+Technologies.;Turning+Ideas+Into+Reality.;Always+Learning.+Always+Building." />
 
@@ -226,7 +226,7 @@ A dashboard-based web application developed for student productivity.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yuvanavinash26/yuvanavinash26/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub Contributions"/>
+<img src="https://raw.githubusercontent.com/yuvanavinash26/yuvanavinash26/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub Contributions"/>
 
 </div>
 
@@ -236,19 +236,13 @@ A dashboard-based web application developed for student productivity.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yuvanavinash26&bg_color=0D1117&color=36BCF7&line=0077B6&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yuvanavinash26&theme=tokyo-night&area=true&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
-## 💬 A Little Reminder
-
 <div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%"/>
-
-<br/><br/>
 
 ### "Great things are built one commit at a time."
 
@@ -263,4 +257,3 @@ A dashboard-based web application developed for student productivity.
 </div>
 
 <!-- END OF README -->
-
